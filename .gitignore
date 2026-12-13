@@ -12,6 +12,36 @@
 .swiftpm/
 migrate_working_dir/
 
+# Dependencies and generated build output
+node_modules/
+build/
+.gradle/
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+**/secrets/
+**/secrets.*
+**/.secrets
+**/.secrets.*
+**/credentials.*
+**/*service-account*.json
+*.secret
+*.secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+
 # IntelliJ related
 *.iml
 *.ipr
@@ -30,7 +60,6 @@ migrate_working_dir/
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
-/build/
 /coverage/
 
 # Symbolication related

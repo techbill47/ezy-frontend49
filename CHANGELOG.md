@@ -2,6 +2,20 @@
 
 Keep newest entries first. Add an entry at the top for every Codex task that changes project files. Record why, files/areas affected, validation actually performed, and unresolved inputs. Update source specs and cross-references as needed; this log is not a substitute for them. Read-only tasks do not need an entry.
 
+## 2026-12-13 — Harden Git ignore rules
+
+- Added ignore rules for Node dependencies, nested build/Gradle output, iOS Pods/Flutter artifacts, local `.env` files, and common credential/secret files.
+- Checked tracked paths with `git ls-files`; none of the listed dependency/build artifacts or secret candidates were committed, so no cached files needed removal and local files were left untouched. No `.g.dart` generator is configured, so that extension remains trackable.
+- Validation: reviewed ignore patterns and tracked-file scan. No application tests were run.
+- Open inputs: none.
+
+## 2026-12-13 — Add startup and view-switch flow
+
+- Implemented the supplied Tekcon wordmark → animated Z loader → student preview sequence, with the same loader when switching between student and coordinator preview views. Kept first-run onboarding and sign-in/registration paths reachable and labeled sample dashboard/sync content as preview-only.
+- Applied the supplied EZY Z mark to Android and iOS launcher icons and matched native pre-Flutter launch backgrounds; updated English/French strings, product and screen specs, the startup decision record, and README.
+- Validation: generated localization sources and formatted/analyzed the Flutter app; built a debug Android APK for device testing. No automated tests or phone runtime checks were run.
+- Open inputs: auth, role-grant, attendance and sync services remain disconnected; test startup on a real Android phone and confirm iOS icon/build behavior in the cloud workflow.
+
 ## 2026-12-11 — Implement first mobile design milestone (A1-A9)
 
 - Matched the supplied dark mobile references for the EZY/Tekcon first-run splash, onboarding, login, consent and registration A4/A5 flow. Added shared four-cell PIN input and presentation components for A6 photo, A8 "This is not me", A9 lock/reset, and the A3 device-not-allowed state.
