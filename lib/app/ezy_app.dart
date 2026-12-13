@@ -6,7 +6,7 @@ import '../core/widgets/ezy_state_view.dart';
 import '../features/auth/presentation/login_screen.dart';
 import '../features/onboarding/presentation/consent_screen.dart';
 import '../features/onboarding/presentation/onboarding_screen.dart';
-import '../features/onboarding/presentation/splash_screen.dart';
+import '../features/startup/presentation/startup_switch_screen.dart';
 import '../l10n/generated/app_localizations.dart';
 
 class EzyApp extends StatelessWidget {
@@ -39,22 +39,9 @@ class EzyApp extends StatelessWidget {
           return _BootstrapError(onRetry: onRetryBootstrap);
         }
         if (!snapshot.hasData) return const _BootstrapLoading();
-        if (snapshot.data!) return const LoginScreen();
-        return SplashScreen(
-          onFinished: () => Navigator.of(context).pushReplacement(
-            MaterialPageRoute<void>(
-              builder: (_) => TekconSplashScreen(
-                onFinished: () => Navigator.of(context).pushReplacement(
-                  MaterialPageRoute<void>(
-                    builder: (_) => OnboardingScreen(
-                      onSignIn: _goToSignIn,
-                      onGetStarted: _goToConsent,
-                    ),
-                  ),
-                ),
-              ),
-            ),
-          ),
+        return StartupSequence(
+          onFinished: () =>
+              _showStartupPreview(context, firstRun: !snapshot.data!),
         );
       },
     ),
@@ -65,6 +52,40 @@ class EzyApp extends StatelessWidget {
     if (!context.mounted) return;
     Navigator.of(context).pushReplacement(
       MaterialPageRoute<void>(builder: (_) => const LoginScreen()),
+    );
+  }
+
+  void _showStartupPreview(BuildContext context, {required bool firstRun}) {
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute<void>(
+        builder: (_) => StartupSwitchScreen(
+          firstRun: firstRun,
+          onSignIn: _goToSignIn,
+          onGetStarted: _goToOnboarding,
+          onReplay: () => _replayStartup(context, firstRun: firstRun),
+        ),
+      ),
+    );
+  }
+
+  void _replayStartup(BuildContext context, {required bool firstRun}) {
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute<void>(
+        builder: (_) => StartupSequence(
+          onFinished: () => _showStartupPreview(context, firstRun: firstRun),
+        ),
+      ),
+    );
+  }
+
+  Future<void> _goToOnboarding(BuildContext context) async {
+    await onWelcomeComplete();
+    if (!context.mounted) return;
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute<void>(
+        builder: (_) =>
+            OnboardingScreen(onSignIn: _goToSignIn, onGetStarted: _goToConsent),
+      ),
     );
   }
 

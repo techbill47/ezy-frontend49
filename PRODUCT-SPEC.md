@@ -149,7 +149,7 @@ All three switch on per school; March ships whatever is ready. Build order: atte
 
 ## Design
 
-Order: visual identity and components, student core flow, coordinator flow, HOD website, admin website. Logo (Decided): five-node green molecule on a near-black rounded square. Start palette: dark navy `#0C1B2A`, neon green `#00FF87` (light mode `#008040`), pill buttons, 16px cards, Material 3. The full screen list is in `SCREENS-SPEC.md`. Every screen has loading, error and empty states and works with the offline banner. The onboarding carousel and Tekcon splash show only on the very first open after install.
+Order: visual identity and components, student core flow, coordinator flow, HOD website, admin website. Logo (Decided): supplied Z mark in neon green and white on a near-black square. Start palette: dark navy `#0C1B2A`, neon green `#00FF87` (light mode `#008040`), pill buttons, 16px cards, Material 3. The full screen list is in `SCREENS-SPEC.md`. Every screen has loading, error and empty states and works with the offline banner. App opening follows the Tekcon wordmark → animated Z loader → student home sequence; the student/coordinator view switch uses the same loader. The first-run onboarding carousel remains reachable from the startup screen. The current home and switch are preview data until authentication and role-grant services are connected.
 
 ## Out of scope for launch
 

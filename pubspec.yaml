@@ -23,3 +23,5 @@ dev_dependencies:
 flutter:
   generate: true
   uses-material-design: true
+  assets:
+    - screens/ezy-icon-final-1024.png

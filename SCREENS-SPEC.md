@@ -10,15 +10,15 @@ Updated Dec 11 2026. 66 screens: app 50, HOD website 10, admin website 6. Tontu'
 - Launch screens ship first. Fee, wallet and Note Hub screens are designed now and switched on per school.
 - Tabs: student sees Home, My attendance, (Wallet, Notes when on), Settings. A coordinator also sees a Switch icon in the bottom nav (after Refresh in Settings) that toggles Student view and Coordinator view of the same account. Switching works offline after the first load and lasts the semester.
 - Registration order is A1/A1b, A2, A7 consent, A4 school/department/level, A5 account details, account creation, then A6 optional photo. Photo failure or skip uses initials. A6 is post-registration even though its visual reference is titled "Registration 3 of 3."
-- The mobile references in `screens/` define the current visual direction for A1-A10: dark navy surfaces, neon-green actions, rounded fields/cards and the supplied EZY/Tekcon marks. HOD desktop references in the same folder belong to the website, not the Flutter app.
+- The mobile references in `screens/` define the current visual direction for A1-A10 and the startup/switch prototype: near-black surfaces, neon-green actions, rounded cards and the supplied EZY/Tekcon marks. HOD desktop references in the same folder belong to the website, not the Flutter app.
 - All coordinator devices keep EZY foregrounded with screen awake at launch. Screen-off operation is unsupported unless that exact Android device/OS has passed the recorded matrix.
 
 ## A. App: entry and account (11)
 
 | ID | Screen | Content and actions | Offline / notes |
 |---|---|---|---|
-| A1 | Splash | EZY logo/tagline splash, followed by the separate Tekcon wordmark card (A1b), on the very first open only | Always works |
-| A2 | Onboarding | Feature carousel, Get started / Sign in. First open only | Always works |
+| A1 | App opening | Tekcon wordmark card, animated Z loading screen, then student home. Replay repeats this sequence. Use the supplied EZY Z mark as the launcher icon. | Always works |
+| A2 | Onboarding | Feature carousel, Get started / Sign in. Reachable from the first-run startup screen | Always works |
 | A3 | Login | Matricule + 4-digit PIN. Locked account message after 5 wrong PINs; clear DEVICE_NOT_ALLOWED message with reset instructions | Needs internet. After a first login the app opens offline with cached data |
 | A4 | Registration 1 | School, department, level (lists from the server) | Needs internet |
 | A5 | Registration 2 | Matricule (pattern checked), name, phone, PIN, confirm PIN. "Enter details exactly as on your record" | Needs internet. Matricule already claimed leads to A8 |
@@ -133,7 +133,7 @@ Responsive, read-only. Exports to PDF and Excel or CSV from list screens.
 
 ### Current frontend implementation status
 
-- The Flutter presentation layer now covers A1-A9 using the supplied designs. The first-run path (A1/A1b, A2, A3, A7, A4 and A5) is navigable; A4/A5 forms validate locally. Account lock/reset, `DEVICE_NOT_ALLOWED`, and "This is not me" screens are presentation components awaiting API error/callback wiring.
+- A1 now follows the supplied startup reference: Tekcon wordmark, animated Z loader and student preview. The preview switches between student and coordinator views locally through the same style of loader; sync and sample class data are not connected to services. The supplied Z image is used for the app launcher icon. The first-run carousel and existing A3, A7, A4 and A5 flows remain reachable; registration forms validate locally. Account lock/reset, `DEVICE_NOT_ALLOWED`, and "This is not me" screens are presentation components awaiting API error/callback wiring.
 - Registration school, department and level choices are temporary preview values. Replace them with `GET /schools` and `GET /schools/{schoolId}/registration-options`; do not submit preview values to a service.
 - A6 has a camera placeholder only. The camera capture/upload flow and approved privacy-policy URL are not connected. Keep account registration blocked until the published consent content and API service are available.
 - A10, A11, student attendance B1-B9, coordinator C1-C16 and the HOD/admin websites are not implemented in Flutter by this milestone.
@@ -152,6 +152,6 @@ Responsive, read-only. Exports to PDF and Excel or CSV from list screens.
 | G1-G10 | `/hod/login`, `/hod/*` read/export routes | Website requires internet; response never includes phone/photo. |
 | H1-H6 | `/admin/login`, `/admin/*`, `/users/{id}/photo` | Website requires internet; every mutation is audited. |
 
-Local-only screens/actions are intentionally not API routes: splash/onboarding, BLE diagnostic screen, phone-lock confirmation, local check-in PIN, QR display/scan, notification preferences, local PDFs, cached queue/countdowns, and offline screen state. The client data layer must keep network calls behind the contract and must not invent server fields.
+Local-only screens/actions are intentionally not API routes: startup animation and preview-only role switch, splash/onboarding, BLE diagnostic screen, phone-lock confirmation, local check-in PIN, QR display/scan, notification preferences, local PDFs, cached queue/countdowns, and offline screen state. The client data layer must keep network calls behind the contract and must not invent server fields.
 
 

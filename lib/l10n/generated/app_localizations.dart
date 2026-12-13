@@ -122,6 +122,108 @@ abstract class AppLocalizations {
   /// **'tekcon'**
   String get tekconWordmark;
 
+  /// No description provided for @startupLoading.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading'**
+  String get startupLoading;
+
+  /// No description provided for @startupPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample preview data'**
+  String get startupPreview;
+
+  /// No description provided for @startupStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Student'**
+  String get startupStudent;
+
+  /// No description provided for @startupCoordinator.
+  ///
+  /// In en, this message translates to:
+  /// **'Class coordinator'**
+  String get startupCoordinator;
+
+  /// No description provided for @startupCourseName.
+  ///
+  /// In en, this message translates to:
+  /// **'Thermodynamics'**
+  String get startupCourseName;
+
+  /// No description provided for @startupCourseDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'MEC 201 · Mark attendance when the session is live'**
+  String get startupCourseDetail;
+
+  /// No description provided for @startupStartSession.
+  ///
+  /// In en, this message translates to:
+  /// **'Start a session'**
+  String get startupStartSession;
+
+  /// No description provided for @startupCoordinatorDashboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Your coordinator dashboard'**
+  String get startupCoordinatorDashboard;
+
+  /// No description provided for @switchToCoordinator.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch to coordinator'**
+  String get switchToCoordinator;
+
+  /// No description provided for @switchToStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch to student'**
+  String get switchToStudent;
+
+  /// No description provided for @startupSwitchingToCoordinator.
+  ///
+  /// In en, this message translates to:
+  /// **'Switching to coordinator'**
+  String get startupSwitchingToCoordinator;
+
+  /// No description provided for @startupSwitchingToStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Switching to student'**
+  String get startupSwitchingToStudent;
+
+  /// No description provided for @startupSyncNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Sync now'**
+  String get startupSyncNow;
+
+  /// No description provided for @startupSyncPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Sync preview only — attendance services are not connected yet.'**
+  String get startupSyncPreview;
+
+  /// No description provided for @startupReplay.
+  ///
+  /// In en, this message translates to:
+  /// **'Replay app opening'**
+  String get startupReplay;
+
+  /// No description provided for @startupGetStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Get started'**
+  String get startupGetStarted;
+
+  /// No description provided for @startupSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in or create an account'**
+  String get startupSignIn;
+
   /// No description provided for @splashTagline.
   ///
   /// In en, this message translates to:
@@ -787,6 +889,516 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Onboarding page'**
   String get a11yOnboardingPage;
+
+  /// No description provided for @studentPreviewLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Student screen previews'**
+  String get studentPreviewLabel;
+
+  /// No description provided for @previewData.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample preview data'**
+  String get previewData;
+
+  /// No description provided for @previewStudentName.
+  ///
+  /// In en, this message translates to:
+  /// **'Ambe'**
+  String get previewStudentName;
+
+  /// No description provided for @previewMatricule.
+  ///
+  /// In en, this message translates to:
+  /// **'UBa24E0123'**
+  String get previewMatricule;
+
+  /// No description provided for @settings.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settings;
+
+  /// No description provided for @payWithin.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay within 1 day 23 hours'**
+  String get payWithin;
+
+  /// No description provided for @semesterFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Semester fee'**
+  String get semesterFee;
+
+  /// No description provided for @payNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay now'**
+  String get payNow;
+
+  /// No description provided for @feeAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'500 XAF'**
+  String get feeAmount;
+
+  /// No description provided for @markAttendance.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark attendance'**
+  String get markAttendance;
+
+  /// No description provided for @waitingOneCheckin.
+  ///
+  /// In en, this message translates to:
+  /// **'1 check-in waiting'**
+  String get waitingOneCheckin;
+
+  /// No description provided for @syncNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Sync now'**
+  String get syncNow;
+
+  /// No description provided for @recentCourses.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent courses'**
+  String get recentCourses;
+
+  /// No description provided for @courseThermodynamics.
+  ///
+  /// In en, this message translates to:
+  /// **'Thermodynamics'**
+  String get courseThermodynamics;
+
+  /// No description provided for @courseFluidMechanics.
+  ///
+  /// In en, this message translates to:
+  /// **'Fluid Mechanics'**
+  String get courseFluidMechanics;
+
+  /// No description provided for @courseEngineeringMath.
+  ///
+  /// In en, this message translates to:
+  /// **'Engineering Maths'**
+  String get courseEngineeringMath;
+
+  /// No description provided for @courseCodeThermodynamics.
+  ///
+  /// In en, this message translates to:
+  /// **'ENG 201'**
+  String get courseCodeThermodynamics;
+
+  /// No description provided for @present.
+  ///
+  /// In en, this message translates to:
+  /// **'Present'**
+  String get present;
+
+  /// No description provided for @manual.
+  ///
+  /// In en, this message translates to:
+  /// **'Manual'**
+  String get manual;
+
+  /// No description provided for @attendanceToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Today · 2 of 3 sessions'**
+  String get attendanceToday;
+
+  /// No description provided for @listeningForClass.
+  ///
+  /// In en, this message translates to:
+  /// **'Listening for your class'**
+  String get listeningForClass;
+
+  /// No description provided for @keepPhoneOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep this screen open. Your phone is listening for the class signal.'**
+  String get keepPhoneOpen;
+
+  /// No description provided for @notHearing.
+  ///
+  /// In en, this message translates to:
+  /// **'Not hearing it?'**
+  String get notHearing;
+
+  /// No description provided for @bluetoothEnabled.
+  ///
+  /// In en, this message translates to:
+  /// **'Bluetooth is on'**
+  String get bluetoothEnabled;
+
+  /// No description provided for @nearbyPermissionEnabled.
+  ///
+  /// In en, this message translates to:
+  /// **'Nearby devices permission is allowed'**
+  String get nearbyPermissionEnabled;
+
+  /// No description provided for @phoneCloseToCoordinator.
+  ///
+  /// In en, this message translates to:
+  /// **'Move closer to your coordinator’s phone'**
+  String get phoneCloseToCoordinator;
+
+  /// No description provided for @cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancel;
+
+  /// No description provided for @confirmItsYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm it’s you'**
+  String get confirmItsYou;
+
+  /// No description provided for @phoneHearsClass.
+  ///
+  /// In en, this message translates to:
+  /// **'Your phone heard the class signal. Confirm to record your attendance.'**
+  String get phoneHearsClass;
+
+  /// No description provided for @touchFingerprint.
+  ///
+  /// In en, this message translates to:
+  /// **'Touch the fingerprint sensor'**
+  String get touchFingerprint;
+
+  /// No description provided for @usePhonePasscode.
+  ///
+  /// In en, this message translates to:
+  /// **'Use phone passcode'**
+  String get usePhonePasscode;
+
+  /// No description provided for @useCheckinPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Use check-in PIN'**
+  String get useCheckinPin;
+
+  /// No description provided for @confirmationNotConnected.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone confirmation is not connected yet.'**
+  String get confirmationNotConnected;
+
+  /// No description provided for @attendanceSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Attendance saved'**
+  String get attendanceSaved;
+
+  /// No description provided for @expiresIn14Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Your check-in is saved on this phone. It can sync within 14 days.'**
+  String get expiresIn14Days;
+
+  /// No description provided for @done.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get done;
+
+  /// No description provided for @seeWaitingCheckins.
+  ///
+  /// In en, this message translates to:
+  /// **'See waiting check-ins'**
+  String get seeWaitingCheckins;
+
+  /// No description provided for @waitingToSync.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting to sync'**
+  String get waitingToSync;
+
+  /// No description provided for @offlineQueueNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'You’re offline. Check-ins will sync when you’re back online.'**
+  String get offlineQueueNotice;
+
+  /// No description provided for @expiresInDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Expires in {days} days'**
+  String expiresInDays(String days);
+
+  /// No description provided for @expiredNotMarked.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired, not marked'**
+  String get expiredNotMarked;
+
+  /// No description provided for @attendanceByCourse.
+  ///
+  /// In en, this message translates to:
+  /// **'Attendance by course'**
+  String get attendanceByCourse;
+
+  /// No description provided for @overall.
+  ///
+  /// In en, this message translates to:
+  /// **'Overall'**
+  String get overall;
+
+  /// No description provided for @atRisk.
+  ///
+  /// In en, this message translates to:
+  /// **'At risk'**
+  String get atRisk;
+
+  /// No description provided for @expiredNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired, not marked check-ins appear here.'**
+  String get expiredNotes;
+
+  /// No description provided for @proofOfAttendance.
+  ///
+  /// In en, this message translates to:
+  /// **'Proof of attendance'**
+  String get proofOfAttendance;
+
+  /// No description provided for @proofDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'A PDF of your attendance for this semester, formatted for your coordinator.'**
+  String get proofDescription;
+
+  /// No description provided for @samplePdfFilename.
+  ///
+  /// In en, this message translates to:
+  /// **'EZY_attendance_UBa24E0123.pdf'**
+  String get samplePdfFilename;
+
+  /// No description provided for @sharePDF.
+  ///
+  /// In en, this message translates to:
+  /// **'Share PDF'**
+  String get sharePDF;
+
+  /// No description provided for @generateAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Generate again'**
+  String get generateAgain;
+
+  /// No description provided for @pdfNotConnected.
+  ///
+  /// In en, this message translates to:
+  /// **'PDF generation is not connected yet.'**
+  String get pdfNotConnected;
+
+  /// No description provided for @setCheckinPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Set your check-in PIN'**
+  String get setCheckinPin;
+
+  /// No description provided for @checkinPinExplanation.
+  ///
+  /// In en, this message translates to:
+  /// **'If your phone has no screen lock, use this PIN to confirm check-ins.'**
+  String get checkinPinExplanation;
+
+  /// No description provided for @newCheckinPin.
+  ///
+  /// In en, this message translates to:
+  /// **'New PIN'**
+  String get newCheckinPin;
+
+  /// No description provided for @pinSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Your check-in PIN is saved securely on this phone.'**
+  String get pinSaved;
+
+  /// No description provided for @syncNotConnected.
+  ///
+  /// In en, this message translates to:
+  /// **'Sync is not connected yet.'**
+  String get syncNotConnected;
+
+  /// No description provided for @settingsNotConnected.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings are not part of this screen milestone yet.'**
+  String get settingsNotConnected;
+
+  /// No description provided for @home.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get home;
+
+  /// No description provided for @myAttendance.
+  ///
+  /// In en, this message translates to:
+  /// **'My attendance'**
+  String get myAttendance;
+
+  /// No description provided for @currentSemester.
+  ///
+  /// In en, this message translates to:
+  /// **'Current semester'**
+  String get currentSemester;
+
+  /// No description provided for @previewScreenB1.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get previewScreenB1;
+
+  /// No description provided for @previewScreenB2.
+  ///
+  /// In en, this message translates to:
+  /// **'Listening'**
+  String get previewScreenB2;
+
+  /// No description provided for @previewScreenB3.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm attendance'**
+  String get previewScreenB3;
+
+  /// No description provided for @previewScreenB4.
+  ///
+  /// In en, this message translates to:
+  /// **'Check-in result'**
+  String get previewScreenB4;
+
+  /// No description provided for @previewScreenB5.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting to sync'**
+  String get previewScreenB5;
+
+  /// No description provided for @previewScreenB6.
+  ///
+  /// In en, this message translates to:
+  /// **'My attendance'**
+  String get previewScreenB6;
+
+  /// No description provided for @previewScreenB7.
+  ///
+  /// In en, this message translates to:
+  /// **'Proof of attendance'**
+  String get previewScreenB7;
+
+  /// No description provided for @previewScreenB8.
+  ///
+  /// In en, this message translates to:
+  /// **'Set check-in PIN'**
+  String get previewScreenB8;
+
+  /// No description provided for @checkinCountWaiting.
+  ///
+  /// In en, this message translates to:
+  /// **'3 check-ins waiting'**
+  String get checkinCountWaiting;
+
+  /// No description provided for @todayAtTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Today, 8:02'**
+  String get todayAtTime;
+
+  /// No description provided for @mondayAtTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Mon, 10:15'**
+  String get mondayAtTime;
+
+  /// No description provided for @fridayAtTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Fri, 14:00'**
+  String get fridayAtTime;
+
+  /// No description provided for @saturdayAtTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Sat, 9:00'**
+  String get saturdayAtTime;
+
+  /// No description provided for @courseCodeFluid.
+  ///
+  /// In en, this message translates to:
+  /// **'MEC 205'**
+  String get courseCodeFluid;
+
+  /// No description provided for @courseCodeEngineering.
+  ///
+  /// In en, this message translates to:
+  /// **'MAT 201'**
+  String get courseCodeEngineering;
+
+  /// No description provided for @sessions24.
+  ///
+  /// In en, this message translates to:
+  /// **'24 sessions'**
+  String get sessions24;
+
+  /// No description provided for @sessions22.
+  ///
+  /// In en, this message translates to:
+  /// **'22 sessions'**
+  String get sessions22;
+
+  /// No description provided for @sessions26.
+  ///
+  /// In en, this message translates to:
+  /// **'26 sessions'**
+  String get sessions26;
+
+  /// No description provided for @signalFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Signal found'**
+  String get signalFound;
+
+  /// No description provided for @queuedCheckinExpiry.
+  ///
+  /// In en, this message translates to:
+  /// **'Your check-in is saved on this phone. It can sync within 14 days.'**
+  String get queuedCheckinExpiry;
+
+  /// No description provided for @notMarked.
+  ///
+  /// In en, this message translates to:
+  /// **'Not marked'**
+  String get notMarked;
+
+  /// No description provided for @expiredAttendanceLine.
+  ///
+  /// In en, this message translates to:
+  /// **'1 check-in expired before it synced: Fluid Mechanics, 3 Nov.'**
+  String get expiredAttendanceLine;
+
+  /// No description provided for @syncNeedsInternet.
+  ///
+  /// In en, this message translates to:
+  /// **'Syncing needs internet.'**
+  String get syncNeedsInternet;
+
+  /// No description provided for @phoneLockConfirmation.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is saved until you confirm.'**
+  String get phoneLockConfirmation;
+
+  /// No description provided for @pdfShareUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'PDF sharing is not connected yet.'**
+  String get pdfShareUnavailable;
 }
 
 class _AppLocalizationsDelegate

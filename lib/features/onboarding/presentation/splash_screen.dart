@@ -95,7 +95,7 @@ class _TekconSplashScreenState extends State<TekconSplashScreen> {
   @override
   void initState() {
     super.initState();
-    _timer = Timer(const Duration(milliseconds: 900), () {
+    _timer = Timer(const Duration(milliseconds: 1500), () {
       if (mounted) widget.onFinished();
     });
   }
@@ -107,28 +107,46 @@ class _TekconSplashScreenState extends State<TekconSplashScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    backgroundColor: EzyColors.navy,
-    body: Center(
-      child: Text.rich(
-        TextSpan(
+  Widget build(BuildContext context) {
+    final wordmark = AppLocalizations.of(context).tekconWordmark;
+    final splitAt = wordmark.length >= 3 ? 3 : wordmark.length;
+    return Scaffold(
+      backgroundColor: const Color(0xFF05090D),
+      body: Center(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
           children: [
-            TextSpan(
-              text: 'tek',
-              style: TextStyle(color: Colors.white.withValues(alpha: .9)),
+            Text.rich(
+              TextSpan(
+                children: [
+                  TextSpan(
+                    text: wordmark.substring(0, splitAt),
+                    style: TextStyle(color: Colors.white.withValues(alpha: .9)),
+                  ),
+                  TextSpan(
+                    text: wordmark.substring(splitAt),
+                    style: const TextStyle(color: EzyColors.neonGreen),
+                  ),
+                ],
+              ),
+              style: const TextStyle(
+                fontSize: 54,
+                fontWeight: FontWeight.w600,
+                letterSpacing: -1,
+              ),
             ),
-            const TextSpan(
-              text: 'con',
-              style: TextStyle(color: EzyColors.neonGreen),
+            const SizedBox(height: 18),
+            Container(
+              width: 64,
+              height: 6,
+              decoration: BoxDecoration(
+                color: EzyColors.neonGreen,
+                borderRadius: BorderRadius.circular(3),
+              ),
             ),
           ],
         ),
-        style: const TextStyle(
-          fontSize: 29,
-          fontWeight: FontWeight.w600,
-          letterSpacing: -.6,
-        ),
       ),
-    ),
-  );
+    );
+  }
 }

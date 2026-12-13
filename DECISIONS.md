@@ -73,6 +73,11 @@ Status: **Decided** (locked product or implementation choice), **Default** (conf
 | Workflow | One milestone per task, one branch per task, pull request into main, never push to main, another teammate reviews. | Decided |
 | Repositories | Visibility and organization placement are team operations. | Operational |
 
+## Startup presentation decision (Dec 13 2026)
+
+- App opening displays the Tekcon wordmark, then an animated Z loader, then the student home. Switching between student and coordinator preview views uses the same loader. Use the supplied Z mark for Android and iOS launcher icons.
+- Current student/coordinator screens and their sample class data are presentation previews only. They do not imply authentication, coordinator authorization or attendance service behavior. Keep the first-run onboarding and account entry flows accessible from startup.
+
 ## Locked implementation decisions (Dec 10 2026)
 
 | Area | Decision |
